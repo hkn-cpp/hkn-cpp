@@ -38,8 +38,6 @@ I'm a student who likes to dig into a problem, figure out how it works and build
   <a href="https://medium.com/@celephakan740"><img src="https://img.shields.io/badge/Medium-@celephakan740-000000?style=for-the-badge&logo=medium" alt="Medium"></a>
 </p>
 
-<p align="center"><i>"Nihil spero, nihil timeo; liber sum."</i></p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer" alt="" width="100%">
 </p>
